@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: portafolio-quilogran
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    staticPublishPath: dist
+
+    # SPA: React Router necesita que todas las rutas sirvan index.html
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
+
+    envVars:
+      - key: VITE_URL_BACKEND
+        value: https://quilogram-portfolio.alwaysdata.net
