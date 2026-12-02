@@ -1,0 +1,14 @@
+# Dependencias
+node_modules
+
+# Build
+dist
+dist-ssr
+
+# Archivos locales
+*.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
